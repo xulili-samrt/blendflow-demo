@@ -1,1 +1,0 @@
-import{B as o}from"./index-xfqYhQMz.js";import{J as s,d as n,V as r,Y as a,h as p}from"./index-CVi8Fl8a.js";var c=s({name:"TypographyTitle",inheritAttrs:!1,props:{heading:{type:Number,default:1}},setup(e){const{heading:t}=a(e);return{component:p(()=>`h${t?.value}`)}},render(){const{component:e}=this;return n(o,r(this.$attrs,{component:e}),this.$slots)}});export{c as T};
