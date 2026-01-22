@@ -1,0 +1,1 @@
+import{ad as e,M as r}from"./index-CVi8Fl8a.js";const c=async(a,t)=>{const s=await e.post(`/product/formula/${a}`,t);return r.success(s.data),s.data},u=async a=>(await e.get(`/product/formula/${a}`)).data,d=async(a,t)=>{const s=await e.delete(`/product/formula/${a}/${t}`);return r.success(s.data),s.data};export{d,u as g,c as s};
