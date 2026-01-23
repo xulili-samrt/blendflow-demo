@@ -1,1 +1,0 @@
-import{ad as e,j as t,M as o}from"./index-CjcKkOT-.js";const r=async a=>{console.log(a);let s=await e.post("/task",a);return t().load(),o.info(s.data),s.data},d=async a=>{let s=await e.delete(`/task/${a}`);return t().load(),o.info(s.data),s.data},l=async a=>{console.log(a);let s=await e.put(`/task/${a.id}`,a);return t().load(),o.info(s.data),s.data};export{d,r as s,l as u};

@@ -1,1 +1,0 @@
-import{_ as s,i as e,w as a,v as c,o,K as i,x as _}from"./index-CjcKkOT-.js";const l={};function p(u,d){const t=c("router-view");return o(),e(t,null,{default:a(({Component:r,route:n})=>[(o(),e(i,{max:10,include:"dashboard,projectList,rmList,productList"},[(o(),e(_(r),{key:n.fullPath}))],1024))]),_:1})}const f=s(l,[["render",p]]);export{f as default};

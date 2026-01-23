@@ -1,0 +1,1 @@
+import{a2 as o,b1 as t,i as n,v as r,o as a}from"./index-Cf5zBuJf.js";const u={__name:"index",setup(s){return o(()=>{t().load()}),(c,_)=>{const e=r("router-view");return a(),n(e)}}};export{u as default};
